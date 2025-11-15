@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="pt"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ClassificarIMC.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">Projetos-em-Java</a> &gt; <a href="index.source.html" class="el_package">br.com.infnet.util</a> &gt; <span class="el_source">ClassificarIMC.java</span></div><h1>ClassificarIMC.java</h1><pre class="source lang-java linenums">package br.com.infnet.util;
+
+<span class="fc" id="L3">public enum ClassificarIMC {</span>
+<span class="fc" id="L4">    MAGREZA_GRAVE(0, 16.0, &quot;Magreza grave&quot;),</span>
+<span class="fc" id="L5">    MAGREZA_MODERADA(16.0, 17.0, &quot;Magreza moderada&quot;),</span>
+<span class="fc" id="L6">    MAGREZA_LEVE(17.0, 18.5, &quot;Magreza leve&quot;),</span>
+<span class="fc" id="L7">    SAUDAVEL(18.5, 25.0, &quot;Saudável&quot;),</span>
+<span class="fc" id="L8">    SOBREPESO(25.0, 30.0, &quot;Sobrepeso&quot;),</span>
+<span class="fc" id="L9">    OBESIDADE_GRAU_I(30.0, 35.0, &quot;Obesidade Grau I&quot;),</span>
+<span class="fc" id="L10">    OBESIDADE_GRAU_II(35.0, 40.0, &quot;Obesidade Grau II&quot;),</span>
+<span class="fc" id="L11">    OBESIDADE_GRAU_III(40.0, Double.MAX_VALUE, &quot;Obesidade Grau III&quot;);</span>
+
+    private final double min;
+    private final double max;
+    private final String descricao;
+
+<span class="fc" id="L17">    ClassificarIMC(double min, double max, String descricao) {</span>
+<span class="fc" id="L18">        this.min = min;</span>
+<span class="fc" id="L19">        this.max = max;</span>
+<span class="fc" id="L20">        this.descricao = descricao;</span>
+<span class="fc" id="L21">    }</span>
+
+    public static String classificar(double imc) {
+<span class="fc bfc" id="L24" title="All 2 branches covered.">        for (ClassificarIMC c : values()) {</span>
+<span class="fc bfc" id="L25" title="All 4 branches covered.">            if (imc &gt;= c.min &amp;&amp; imc &lt; c.max) {</span>
+<span class="fc" id="L26">                return c.descricao;</span>
+            }
+        }
+<span class="fc" id="L29">        throw new IllegalArgumentException(&quot;IMC inválido: &quot; + imc);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>

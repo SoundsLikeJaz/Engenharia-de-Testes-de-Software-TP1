@@ -1,0 +1,5 @@
+br\com\infnet\CalculoIMC.class
+br\com\infnet\util\ClassificarIMC.class
+br\com\infnet\model\Pessoa.class
+br\com\infnet\io\ConsoleIO.class
+br\com\infnet\io\IO.class

@@ -1,0 +1,9 @@
+br\com\infnet\pessoa\limites\PessoaLimitesJqwikTest.class
+br\com\infnet\CalculoIMCTest.class
+br\com\infnet\pessoa\particoes\PessoaParticoesJqwikTest.class
+br\com\infnet\classificarImc\limites\ClassificarIMCLimitesTest.class
+br\com\infnet\classificarImc\particoes\ClassificarIMCParticoesJqwikTest.class
+br\com\infnet\classificarImc\limites\ClassificarIMCLimitesJqwikTest.class
+br\com\infnet\classificarImc\particoes\ClassificarIMCParticoesTest.class
+br\com\infnet\pessoa\particoes\PessoaParticoesTest.class
+br\com\infnet\pessoa\limites\PessoaLimitesTest.class
